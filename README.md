@@ -7,7 +7,7 @@ Mutes T3 Code's Android alerts while the phone is near a Mac that is in use.
 
 ## Install
 
-    mac/install.sh                 # approve the Bluetooth prompt
+    mac/install.sh                 # approve the Bluetooth prompt; without an Apple signing certificate, set SIGN_IDENTITY=-
     cd android && ANDROID_SERIAL=<serial> ./gradlew installDebug
 
     P=com.kalenwallin.nearbymute
@@ -26,3 +26,7 @@ Turn the switch in the app **off first**. That restores T3 Code's channel; unins
     launchctl bootout gui/$UID/com.kalenwallin.nearby-beacon
     rm ~/Library/LaunchAgents/com.kalenwallin.nearby-beacon.plist
     rm -r ~/Applications/"Nearby Beacon.app"
+
+## License
+
+[MIT](LICENSE)
