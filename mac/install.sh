@@ -19,7 +19,7 @@ cat > "$plist" <<P
 <key>Label</key><string>$label</string>
 <key>ProgramArguments</key><array><string>$app/Contents/MacOS/nearby-beacon</string></array>
 <key>RunAtLoad</key><true/>
-<key>KeepAlive</key><true/>
+<key>KeepAlive</key><dict><key>SuccessfulExit</key><false/></dict>
 <key>StandardOutPath</key><string>$log</string>
 <key>StandardErrorPath</key><string>$log</string>
 </dict></plist>

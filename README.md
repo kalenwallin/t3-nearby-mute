@@ -2,7 +2,7 @@
 
 Mutes T3 Code's Android alerts while the phone is near a Mac that is in use.
 
-- `mac/`: a background app that broadcasts a Bluetooth LE beacon while the Mac is unlocked and has had keyboard or mouse input in the last 5 minutes.
+- `mac/`: a background app that broadcasts a Bluetooth LE beacon while the Mac is unlocked and has had recent keyboard or mouse input. Its menu bar icon shows the status, pauses the beacon and sets the idle limit (5 minutes by default). Quitting lasts until the next login; a crash restarts it.
 - `android/`: keeps T3 Code's `agent-alerts` channel silent. Each alert triggers one scan of up to 5 seconds. Near: the alert is dismissed. Away, or if anything fails: the channel is made loud and the alert is delivered again.
 
 ## Install
