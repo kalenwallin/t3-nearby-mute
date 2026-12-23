@@ -8,6 +8,7 @@ Mutes T3 Code's Android alerts while the phone is near a Mac that is in use.
 ## Install
 
     mac/install.sh                 # approve the Bluetooth prompt; without an Apple signing certificate, set SIGN_IDENTITY=-
+                                   # with several, put SIGN_IDENTITY=<hash> in mac/signing.local
     cd android && ANDROID_SERIAL=<serial> ./gradlew installDebug
 
     P=com.kalenwallin.nearbymute

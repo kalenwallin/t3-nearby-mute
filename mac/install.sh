@@ -2,6 +2,8 @@
 # Builds the beacon, installs it in ~/Applications and starts it at login.
 set -euo pipefail
 cd "$(dirname "$0")"
+# Optional, git-ignored: SIGN_IDENTITY=<hash from: security find-identity -v -p codesigning>
+if [ -z "${SIGN_IDENTITY:-}" ] && [ -f signing.local ]; then . ./signing.local; fi
 label=com.kalenwallin.nearby-beacon
 app="$HOME/Applications/Nearby Beacon.app"
 plist="$HOME/Library/LaunchAgents/$label.plist"
